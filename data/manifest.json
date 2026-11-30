@@ -50,8 +50,8 @@
    "color": "#3d85c8",
    "weight": 3,
    "title": "[CL] \u2014 Local connectors",
-   "count": 122,
-   "km": 775,
+   "count": 123,
+   "km": 776,
    "km_west_east": 700
   },
   {
@@ -69,8 +69,8 @@
    "color": "#303030",
    "weight": 4,
    "title": "[C]- Network Dedicated Separated Cycling Infrastructure (approx. 200 km)",
-   "count": 203,
-   "km": 183,
+   "count": 209,
+   "km": 185,
    "km_west_east": 200
   }
  ],
