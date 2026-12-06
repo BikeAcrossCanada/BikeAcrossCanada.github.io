@@ -32,8 +32,8 @@
    "color": "#670019",
    "weight": 3,
    "title": "[CN] \u2014 Connector routes (approx. 2,400 km)",
-   "count": 272,
-   "km": 2442,
+   "count": 280,
+   "km": 2445,
    "km_west_east": 2400
   },
   {
@@ -50,8 +50,8 @@
    "color": "#3d85c8",
    "weight": 3,
    "title": "[CL] \u2014 Local connectors",
-   "count": 124,
-   "km": 777,
+   "count": 123,
+   "km": 775,
    "km_west_east": 700
   },
   {
@@ -69,8 +69,8 @@
    "color": "#303030",
    "weight": 4,
    "title": "[C]- Network Dedicated Separated Cycling Infrastructure (approx. 200 km)",
-   "count": 229,
-   "km": 200,
+   "count": 253,
+   "km": 213,
    "km_west_east": 200
   }
  ],
