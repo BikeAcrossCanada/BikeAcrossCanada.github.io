@@ -6,7 +6,7 @@
    "weight": 4,
    "title": "[C1] \u2014 Victoria BC to Cape Spear NL (approx. 6,700 km West\u2013East)",
    "count": 397,
-   "km": 8656,
+   "km": 8657,
    "km_west_east": 6700
   },
   {
@@ -69,7 +69,7 @@
    "color": "#303030",
    "weight": 4,
    "title": "[C]- Network Dedicated Separated Cycling Infrastructure (approx. 200 km)",
-   "count": 328,
+   "count": 329,
    "km": 250,
    "km_west_east": 200
   }
