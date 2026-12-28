@@ -68,10 +68,10 @@
    "code": "C",
    "color": "#303030",
    "weight": 4,
-   "title": "[C]- Network Dedicated Separated Cycling Infrastructure (approx. 300 km)",
-   "count": 366,
-   "km": 338,
-   "km_west_east": 300
+   "title": "[C]- Network Dedicated Separated Cycling Infrastructure (approx. 400 km)",
+   "count": 367,
+   "km": 365,
+   "km_west_east": 400
   }
  ],
  "pois": [
